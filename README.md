@@ -2,7 +2,7 @@
 
 **4th-Year Cybersecurity Engineering Student** at **ESI-SBA** (Sidi Bel Abbès, Algeria) focused on **Incident Response**, **Threat & Anomaly Detection**, **Security Tooling**, and **Machine Learning**.
 
-📄 **[View / Download My CV (PDF)](https://github.com/rboumahdi94-dot/cv/blob/main/Rabab_Boumahdi_CV.pdf)**
+📄 **[View / Download My CV (PDF)](https://github.com/rboumahdi94-dot/rboumahdi94-dot/blob/main/Rabab_Boumahdi_CV.pdf)**
 
 ---
 
